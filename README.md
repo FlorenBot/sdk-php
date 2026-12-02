@@ -66,7 +66,7 @@ try {
 
 ## API Endpoints
 
-All URIs are relative to *http://localhost:8080*
+All URIs are relative to *http://localhost:7777*
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
